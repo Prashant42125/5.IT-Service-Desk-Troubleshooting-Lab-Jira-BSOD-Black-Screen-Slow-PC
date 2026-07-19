@@ -35,7 +35,7 @@ IT Service Desk setup using Jira Service Management. Logged and resolved 3 real-
 ---
 ## 🏗️ Architecture Diagram
 
-<img src="https://github.com/Prashant42125/5.IT-Service-Desk-Troubleshooting-Lab-Jira-BSOD-Black-Screen-Slow-PC/blob/main/Architecture%20Diagram.png"  width="70px">
+<img src="https://github.com/Prashant42125/5.IT-Service-Desk-Troubleshooting-Lab-Jira-BSOD-Black-Screen-Slow-PC/blob/main/Architecture%20Diagram.png">
 
 ---
 
